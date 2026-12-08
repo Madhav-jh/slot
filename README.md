@@ -24,7 +24,7 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-'''
+```
 <html>
 <head>
 <title>Slot Timetable</title>
@@ -121,8 +121,7 @@ Execute the program using runserver command.
 </table>
 </body>
 </html>
-'''
-
+```
 ## OUTPUT
 ![alt text](<JOSH/Screenshot 2026-12-08 142829.png>)
 
